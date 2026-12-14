@@ -713,7 +713,7 @@ section > .show-intro:first-child + .ep-section-head { margin-top: 24px; }
 /* === Team - long-form profile per member, alternating photo / text === */
 .profiles-section { padding-top: 64px; }
 .profiles { display: flex; flex-direction: column; gap: 128px; }
-.profile { display: grid; grid-template-columns: minmax(280px, 480px) 1fr; gap: 80px; align-items: start; }
+.profile { display: grid; grid-template-columns: minmax(280px, 480px) 1fr; gap: 80px; align-items: start; scroll-margin-top: calc(var(--aoq-nav-h) + 24px); }
 .profile--reverse { grid-template-columns: 1fr minmax(280px, 480px); }
 .profile--reverse .profile__photo { order: 2; }
 
